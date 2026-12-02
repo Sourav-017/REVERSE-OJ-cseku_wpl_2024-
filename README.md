@@ -4,6 +4,26 @@ A web-based online judge for practicing programming problems, participating in c
 
 Built for the **CSEKU Web Programming Lab, 2024**, using **Node.js, Express, EJS, and MySQL/MariaDB**.
 
+## Screenshots
+
+### Community Blog
+
+The blog page includes fields for a title, subtitle, content, and author.
+
+![Reverse OJ blog page showing the new-post form](docs/screenshots/blog-page.png)
+
+### Contest Standings
+
+A photograph of the standings page showing participants, problem counts, and solved problems.
+
+![Reverse OJ contest standings displayed on a lab computer](docs/screenshots/contest-standings.png)
+
+## Project Demonstration
+
+Reverse OJ running in a computer lab.
+
+![Reverse OJ running on a workstation during a lab demonstration](docs/screenshots/lab-demonstration.png)
+
 ## Features
 
 ### For Participants
@@ -129,6 +149,7 @@ The problem upload route creates these files automatically for new problems. Imp
 
 ```text
 REVERSE-OJ-cseku_wpl_2024-/
+├── docs/screenshots/         # Application screenshot and demonstration photos
 ├── app.js                    # Express setup, routes, and server startup
 ├── db.js                     # Database connection
 ├── oj.sql                    # Database schema and sample records
